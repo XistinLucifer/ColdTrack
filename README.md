@@ -36,7 +36,7 @@ These limits are starting values, not food-safety standards.
 
 ## Status and limitations
 
-- Tested: SD logging, the Critical alarm, return to Safe when chilled, and a phone alert.
-- Not yet compiled or tested: the status command and the gas percentage display.
+- Tested: SD logging, the Critical alarm, return to Safe when chilled, a phone alert, and the `s` status command.
+- Not yet tested: the gas percentage display.
 - Not yet validated: time-left estimate, gas response to spoilage, and battery run time.
 - The MQ-135 cannot identify gases. Treat it as a rough indicator.
